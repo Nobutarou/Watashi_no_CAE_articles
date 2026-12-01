@@ -673,4 +673,4 @@
 * [Multiscale designer で引張と圧縮で、降伏後の特性を変えるには](https://support.sw.siemens.com/knowledge-base/KB000226448_JA)
 * [Radioss: 異方性ソリッド要素で、材料方向で、ひずみ成分を HyperView 上で評価する方法](https://support.sw.siemens.com/ja-JP/knowledge-base/KB000226470_JA)
 * [HyperMesh で Radioss の要素面を指定するサーフェス定義を作る方法](https://support.sw.siemens.com/knowledge-base/KB000226619_JA)
-* [Radioss: h3d ファイルを出力しない方法](https://support.sw.siemens.com/ja-JP/knowledge-base/KB000226763_JA)
+* [Radioss: h3d ファイルを生成しない方法](https://support.sw.siemens.com/ja-JP/knowledge-base/KB000226763_JA)
