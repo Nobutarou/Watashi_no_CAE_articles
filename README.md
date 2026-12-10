@@ -42,7 +42,8 @@
 * [/SPH/INOUT で SPH を噴射・射出させる方法](https://community.altair.com/discussion/38474/sph-inout-%E3%81%A7-sph-%E3%82%92%E5%99%B4%E5%B0%84-%E5%B0%84%E5%87%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)
 * [エンジンでのトラブルシューティング方法](https://community.altair.com/discussion/41502/%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%81%A7%E3%81%AE%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95)
 * [エンジンファイルで剛体のオン、オフをする方法](https://community.altair.com/discussion/37948/%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A7%E5%89%9B%E4%BD%93%E3%81%AE%E3%82%AA%E3%83%B3-%E3%82%AA%E3%83%95%E3%82%92%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [素材の材料特性を同定する方法を動画で説明します。](https://community.altair.com/discussion/38282/%E7%B4%A0%E6%9D%90%E3%81%AE%E6%9D%90%E6%96%99%E7%89%B9%E6%80%A7%E3%82%92%E5%90%8C%E5%AE%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E5%8B%95%E7%94%BB%E3%81%A7%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99)
+* [素材の材料特性を同定する方法を動画で説明します。](https://community.altair.com/discussion/38282/)
+  * https://support.sw.siemens.com/ja-JP/knowledge-base/AL38282
 * [アルテアの AI ツール 5選](https://community.altair.com/discussion/40351/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%81%AE-ai-%E3%83%84%E3%83%BC%E3%83%AB-5%E9%81%B8)
 * [材料引張試験のくびれ発生後の応力低下データは、材料特性ではなく、形状の特性です。](https://community.altair.com/discussion/39624/)
   * https://support.sw.siemens.com/ja-JP/knowledge-base/AL39624
@@ -207,7 +208,8 @@
 * [/MATS1, ANALYSIS=NLSTAT (弾塑性材料による微小変形非線形静解析) に使用可能な最適化種類を調査します](https://community.altair.com/discussion/41525/mats1-analysis-nlstat-%E5%BC%BE%E5%A1%91%E6%80%A7%E6%9D%90%E6%96%99%E3%81%AB%E3%82%88%E3%82%8B%E5%BE%AE%E5%B0%8F%E5%A4%89%E5%BD%A2%E9%9D%9E%E7%B7%9A%E5%BD%A2%E9%9D%99%E8%A7%A3%E6%9E%90-%E3%81%AB%E4%BD%BF%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E6%9C%80%E9%81%A9%E5%8C%96%E7%A8%AE%E9%A1%9E%E3%82%92%E8%AA%BF%E6%9F%BB%E3%81%97%E3%81%BE%E3%81%99)
 * [音響吸音要素 CAABSF, PAABSF の使い方](https://community.altair.com/discussion/41510/%E9%9F%B3%E9%9F%BF%E5%90%B8%E9%9F%B3%E8%A6%81%E7%B4%A0-caabsf-paabsf-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 * [射出成型解析を行ったモデルと、構造解析 Radioss モデルの向きが異なるときの対処方法](https://community.altair.com/discussion/41398/%E5%B0%84%E5%87%BA%E6%88%90%E5%9E%8B%E8%A7%A3%E6%9E%90%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%9F%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8-%E6%A7%8B%E9%80%A0%E8%A7%A3%E6%9E%90-radioss-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%90%91%E3%81%8D%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AE%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95)
-* [繊維配向テンソルを使う解析で、射出成型解析モデルと、OptiStruct モデルの向きが異なるとき、どうしたらよいのか説明します。](https://community.altair.com/discussion/41383/%E7%B9%8A%E7%B6%AD%E9%85%8D%E5%90%91%E3%83%86%E3%83%B3%E3%82%BD%E3%83%AB%E3%82%92%E4%BD%BF%E3%81%86%E8%A7%A3%E6%9E%90%E3%81%A7-%E5%B0%84%E5%87%BA%E6%88%90%E5%9E%8B%E8%A7%A3%E6%9E%90%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8-optistruct-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%90%91%E3%81%8D%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E3%81%A8%E3%81%8D-%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E3%82%88%E3%81%84%E3%81%AE%E3%81%8B%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99)
+* [繊維配向テンソルを使う解析で、射出成型解析モデルと、OptiStruct モデルの向きが異なるとき、どうしたらよいのか説明します。](https://community.altair.com/discussion/41383/)
+  * https://support.sw.siemens.com/ja-JP/knowledge-base/AL41383
 * [ひずみの出力方法](https://community.altair.com/discussion/41353/%E3%81%B2%E3%81%9A%E3%81%BF%E3%81%AE%E5%87%BA%E5%8A%9B%E6%96%B9%E6%B3%95)
 * [LS-DYNA リーダーを使い方を説明します。](https://community.altair.com/discussion/41627/)
 * [/MAT/LAW36 弾塑性材料で、圧縮と引張りで降伏応力を変える方法](https://community.altair.com/discussion/41437/mat-law36-%E5%BC%BE%E5%A1%91%E6%80%A7%E6%9D%90%E6%96%99%E3%81%A7-%E5%9C%A7%E7%B8%AE%E3%81%A8%E5%BC%95%E5%BC%B5%E3%82%8A%E3%81%A7%E9%99%8D%E4%BC%8F%E5%BF%9C%E5%8A%9B%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95)
@@ -224,7 +226,8 @@
 * [FEKO + Compose + OptiStruct でマイクロ波加熱シミュレーションを行う方法](https://community.altair.com/discussion/41035/feko-compose-optistruct-%E3%81%A7%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E6%B3%A2%E5%8A%A0%E7%86%B1%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A1%8C%E3%81%86%E6%96%B9%E6%B3%95)
 * [アワーグラスモードを見てみよう、そして回避しよう](https://community.altair.com/discussion/39699/%E3%82%A2%E3%83%AF%E3%83%BC%E3%82%B0%E3%83%A9%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86-%E3%81%9D%E3%81%97%E3%81%A6%E5%9B%9E%E9%81%BF%E3%81%97%E3%82%88%E3%81%86)
   * https://support.sw.siemens.com/ja-JP/knowledge-base/AL39699
-* [Radioss に MultiScale Designer を組み合わせることで、引張りと圧縮で弾性係数を変化させる方法をお伝えします](https://community.altair.com/discussion/38809/radioss-%E3%81%AB-multiscale-designer-%E3%82%92%E7%B5%84%E3%81%BF%E5%90%88%E3%82%8F%E3%81%9B%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7-%E5%BC%95%E5%BC%B5%E3%82%8A%E3%81%A8%E5%9C%A7%E7%B8%AE%E3%81%A7%E5%BC%BE%E6%80%A7%E4%BF%82%E6%95%B0%E3%82%92%E5%A4%89%E5%8C%96%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E3%81%8A%E4%BC%9D%E3%81%88%E3%81%97%E3%81%BE%E3%81%99)
+* [Radioss に MultiScale Designer を組み合わせることで、引張りと圧縮で弾性係数を変化させる方法をお伝えします](https://community.altair.com/discussion/38809/)
+  * https://support.sw.siemens.com/ja-JP/knowledge-base/AL38809
 * [繊維強化樹脂材料 /MAT/LAW25 CRASURV 材料のパラメータ設定方法をお伝えします。(Parameter explanation of /MAT/LAW25, CRASURV for a fiber reinforced plastic material)](https://community.altair.com/discussion/41462/)
   * https://support.sw.siemens.com/ja-JP/knowledge-base/AL41462
 * [/PROP/SOLID の推奨設定をお伝えします](https://support.sw.siemens.com/ja-JP/knowledge-base/AL41420)
@@ -309,7 +312,7 @@
 * [RBE3 に強制変位を与えても動く理由を示す例題](https://community.altair.com/discussion/62059/rbe3-%E3%81%AB%E5%BC%B7%E5%88%B6%E5%A4%89%E4%BD%8D%E3%82%92%E4%B8%8E%E3%81%88%E3%81%A6%E3%82%82%E5%8B%95%E3%81%8F%E7%90%86%E7%94%B1%E3%82%92%E7%A4%BA%E3%81%99%E4%BE%8B%E9%A1%8C)
 * [/RBE3 に節点移動系の拘束条件を付けても動かないという例題](https://community.altair.com/discussion/62036/rbe3-%E3%81%AB%E7%AF%80%E7%82%B9%E7%A7%BB%E5%8B%95%E7%B3%BB%E3%81%AE%E6%8B%98%E6%9D%9F%E6%9D%A1%E4%BB%B6%E3%82%92%E4%BB%98%E3%81%91%E3%81%A6%E3%82%82%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E4%BE%8B%E9%A1%8C)
 * [テトラ要素 Itetra10=2 と Itetra4=3 を用いた例題](https://community.altair.com/discussion/62020/%E3%83%86%E3%83%88%E3%83%A9%E8%A6%81%E7%B4%A0-itetra10-2-%E3%81%A8-itetra4-3-%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E4%BE%8B%E9%A1%8C)
-* [MultiScale Designer 2025 でバッチ実行する例題](https://community.altair.com/discussion/61907/multiscale-designer-2025-%E3%81%A7%E3%83%90%E3%83%83%E3%83%81%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E4%BE%8B%E9%A1%8C)
+* [MultiScale Designer 2025 でバッチ実行する例題](https://community.altair.com/discussion/61907/)
 * [HyperMesh 2025.1 グルーピング関係が全て /SET カードに集約されます](https://community.altair.com/discussion/61859/hypermesh-2025-1-%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%94%E3%83%B3%E3%82%B0%E9%96%A2%E4%BF%82%E3%81%8C%E5%85%A8%E3%81%A6-set-%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AB%E9%9B%86%E7%B4%84%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99)
 * [拘束反力の時刻歴グラフデータの出し方](https://community.altair.com/discussion/41355/)
 * [Vim で OptiStruct や Radioss に縦ライン表示を入れて見やすくする例題](https://community.altair.com/discussion/61780/vim-%E3%81%A7-optistruct-%E3%82%84-radioss-%E3%81%AB%E7%B8%A6%E3%83%A9%E3%82%A4%E3%83%B3%E8%A1%A8%E7%A4%BA%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E8%A6%8B%E3%82%84%E3%81%99%E3%81%8F%E3%81%99%E3%82%8B%E4%BE%8B%E9%A1%8C)
@@ -377,10 +380,11 @@
 * [KJOINT2 ばねによる球ジョイントの例題](https://community.altair.com/discussion/63558/kjoint2-%E3%81%B0%E3%81%AD%E3%81%AB%E3%82%88%E3%82%8B%E7%90%83%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AE%E4%BE%8B%E9%A1%8C)
 * [接触に使うシェル要素の板厚は薄すぎないようにしましょう](https://community.altair.com/discussion/63556/%E6%8E%A5%E8%A7%A6%E3%81%AB%E4%BD%BF%E3%81%86%E3%82%B7%E3%82%A7%E3%83%AB%E8%A6%81%E7%B4%A0%E3%81%AE%E6%9D%BF%E5%8E%9A%E3%81%AF%E8%96%84%E3%81%99%E3%81%8E%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E3%81%97%E3%81%BE%E3%81%97%E3%82%87%E3%81%86)
 * [/INTER/TYPE24, TYPE25 などの全体接触に対して、特定パートへの接触力の合力の履歴プロットをする方法](https://community.altair.com/discussion/41450/inter-type24-type25-%E3%81%AA%E3%81%A9%E3%81%AE%E5%85%A8%E4%BD%93%E6%8E%A5%E8%A7%A6%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6-%E7%89%B9%E5%AE%9A%E3%83%91%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E6%8E%A5%E8%A7%A6%E5%8A%9B%E3%81%AE%E5%90%88%E5%8A%9B%E3%81%AE%E5%B1%A5%E6%AD%B4%E3%83%97%E3%83%AD%E3%83%83%E3%83%88%E3%82%92%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [/INTER/TYPE{7,11,19,25} で、エッジでの接触の挙動の違いを理解する例題](https://community.altair.com/discussion/63402/)
+* [/INTER/TYPE{7,11,19,25} で、エッジでの接触の挙動の違いを理解する例題](https://support.sw.siemens.com/ja-JP/knowledge-base/KB000227562_JA)
+* https://community.altair.com/discussion/63402/
 * [伸びたり縮んだりしている状態で組付けられたバネを模擬する方法](https://community.altair.com/discussion/41405/%E4%BC%B8%E3%81%B3%E3%81%9F%E3%82%8A%E7%B8%AE%E3%82%93%E3%81%A0%E3%82%8A%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E7%8A%B6%E6%85%8B%E3%81%A7%E7%B5%84%E4%BB%98%E3%81%91%E3%82%89%E3%82%8C%E3%81%9F%E3%83%90%E3%83%8D%E3%82%92%E6%A8%A1%E6%93%AC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 * [/INTER/TYPE25 で接触剛性をユーザー指定値にする例題](https://community.altair.com/discussion/63384/inter-type25-%E3%81%A7%E6%8E%A5%E8%A7%A6%E5%89%9B%E6%80%A7%E3%82%92%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%8C%87%E5%AE%9A%E5%80%A4%E3%81%AB%E3%81%99%E3%82%8B%E4%BE%8B%E9%A1%8C)
-* [MultiScale Designer 2025 で、材料モデルを選択して入力する方法](https://community.altair.com/discussion/63380/multiscale-designer-2025-%E3%81%A7-%E6%9D%90%E6%96%99%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%A6%E5%85%A5%E5%8A%9B%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+* [MultiScale Designer 2025 で、材料モデルを選択して入力する方法](https://community.altair.com/discussion/63380/)
 * [/BCS/CYCLIC, 周期的境界条件の例題](https://support.sw.siemens.com/ja-JP/okba/KB000219302_JA)
   * https://community.altair.com/discussion/63365
 * [SOL2SPH を利用して、ソリッド要素破断（削除）後の剛性、質量を考慮する方法](https://community.altair.com/discussion/38914/sol2sph-%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%A6-%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E8%A6%81%E7%B4%A0%E7%A0%B4%E6%96%AD-%E5%89%8A%E9%99%A4-%E5%BE%8C%E3%81%AE%E5%89%9B%E6%80%A7-%E8%B3%AA%E9%87%8F%E3%82%92%E8%80%83%E6%85%AE%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
@@ -414,7 +418,7 @@
 * [モデルブラウザで、全エンティティツリーを展開できるようにする方法](https://community.altair.com/discussion/41204/%E3%83%A2%E3%83%87%E3%83%AB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7-%E5%85%A8%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%83%86%E3%82%A3%E3%83%84%E3%83%AA%E3%83%BC%E3%82%92%E5%B1%95%E9%96%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 * [画面回転のキューブや矢印の表示非表示の切り替え](https://community.altair.com/discussion/37393/%E7%94%BB%E9%9D%A2%E5%9B%9E%E8%BB%A2%E3%81%AE%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E3%82%84%E7%9F%A2%E5%8D%B0%E3%81%AE%E8%A1%A8%E7%A4%BA%E9%9D%9E%E8%A1%A8%E7%A4%BA%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88)
 * [HyperStudy で固有値のモード形状を追跡しながら DOE や最適化を行う方法](https://community.altair.com/discussion/37771/hyperstudy-%E3%81%A7%E5%9B%BA%E6%9C%89%E5%80%A4%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%89%E5%BD%A2%E7%8A%B6%E3%82%92%E8%BF%BD%E8%B7%A1%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89-doe-%E3%82%84%E6%9C%80%E9%81%A9%E5%8C%96%E3%82%92%E8%A1%8C%E3%81%86%E6%96%B9%E6%B3%95)
-* [MultiScale Designer 材料を使って、OptiStruct 非線形解析で引張と圧縮のヤング率を変える方法](https://community.altair.com/discussion/37471/multiscale-designer-%E6%9D%90%E6%96%99%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6-optistruct-%E9%9D%9E%E7%B7%9A%E5%BD%A2%E8%A7%A3%E6%9E%90%E3%81%A7%E5%BC%95%E5%BC%B5%E3%81%A8%E5%9C%A7%E7%B8%AE%E3%81%AE%E3%83%A4%E3%83%B3%E3%82%B0%E7%8E%87%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95)
+* [MultiScale Designer 材料を使って、OptiStruct 非線形解析で引張と圧縮のヤング率を変える方法](https://community.altair.com/discussion/37471/)
 * [Generative Design の使い方](https://community.altair.com/discussion/38052/generative-design-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 * [FlightStreamハンズオン演習](https://community.altair.com/discussion/41033/flightstream%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E6%BC%94%E7%BF%92)
 * [FlightStream で解いた流体の圧力を、HyperMesh で構造モデルにマッピングする方法](https://community.altair.com/discussion/38359/flightstream-%E3%81%A7%E8%A7%A3%E3%81%84%E3%81%9F%E6%B5%81%E4%BD%93%E3%81%AE%E5%9C%A7%E5%8A%9B%E3%82%92-hypermesh-%E3%81%A7%E6%A7%8B%E9%80%A0%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AB%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
