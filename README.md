@@ -2,9 +2,9 @@
 
 * [Nastran 線形ギャップの作成方法](https://community.altair.com/discussion/37927)
   * https://support.sw.siemens.com/ja-JP/knowledge-base/AL37927
-* [ソルバーの結果から Python などの外部プログラムで結果処理、抽出する方法](https://community.altair.com/discussion/38755/%E3%82%BD%E3%83%AB%E3%83%90%E3%83%BC%E3%81%AE%E7%B5%90%E6%9E%9C%E3%81%8B%E3%82%89-python-%E3%81%AA%E3%81%A9%E3%81%AE%E5%A4%96%E9%83%A8%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%A7%E7%B5%90%E6%9E%9C%E5%87%A6%E7%90%86-%E6%8A%BD%E5%87%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [ショートカットキー用に関数が用意されていない機能を、スクリプト経由でショートカットキー対応にする方法](https://community.altair.com/discussion/38663/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88%E3%82%AD%E3%83%BC%E7%94%A8%E3%81%AB%E9%96%A2%E6%95%B0%E3%81%8C%E7%94%A8%E6%84%8F%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E6%A9%9F%E8%83%BD%E3%82%92-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E7%B5%8C%E7%94%B1%E3%81%A7%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88%E3%82%AD%E3%83%BC%E5%AF%BE%E5%BF%9C%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [ソルバーフリー、エクセルを使った簡単・高速な線形荷重の同定方法](https://community.altair.com/discussion/39158/%E3%82%BD%E3%83%AB%E3%83%90%E3%83%BC%E3%83%95%E3%83%AA%E3%83%BC-%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AB%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B0%A1%E5%8D%98-%E9%AB%98%E9%80%9F%E3%81%AA%E7%B7%9A%E5%BD%A2%E8%8D%B7%E9%87%8D%E3%81%AE%E5%90%8C%E5%AE%9A%E6%96%B9%E6%B3%95)
+* [ソルバーの結果から Python などの外部プログラムで結果処理、抽出する方法](https://community.altair.com/discussion/38755/)
+* [ショートカットキー用に関数が用意されていない機能を、スクリプト経由でショートカットキー対応にする方法](https://community.altair.com/discussion/38663/)
+* [ソルバーフリー、エクセルを使った簡単・高速な線形荷重の同定方法](https://community.altair.com/discussion/39158/)
 * [インストーラーのダウンロードが成功しているかどうか確認する方法 (Windows 編)](https://community.altair.com/discussion/39552/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A9%E3%83%BC%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%8C%E6%88%90%E5%8A%9F%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%81%A9%E3%81%86%E3%81%8B%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-windows-%E7%B7%A8)
 * [強制回転角速度を与える方法](https://community.altair.com/discussion/37978/%E5%BC%B7%E5%88%B6%E5%9B%9E%E8%BB%A2%E8%A7%92%E9%80%9F%E5%BA%A6%E3%82%92%E4%B8%8E%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95)
 * [重複しているシェル要素を両方とも選択、表示する方法](https://community.altair.com/discussion/38402/%E9%87%8D%E8%A4%87%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%B7%E3%82%A7%E3%83%AB%E8%A6%81%E7%B4%A0%E3%82%92%E4%B8%A1%E6%96%B9%E3%81%A8%E3%82%82%E9%81%B8%E6%8A%9E-%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
@@ -584,7 +584,7 @@
 * [解析よもやま話【第32回：多目的最適化】](https://blog.altairjp.co.jp/yomoyama032/)
 * [解析よもやま話 【第31回：強化繊維の配向】](https://blog.altairjp.co.jp/yomoyama031/)
 * [解析よもやま話 【第29回：材料特性】](https://blog.altairjp.co.jp/yomoyama29/)
-* [解析よもやま話 【第27回：材料の破断と要素サイズ】](https://blog.altairjp.co.jp/yomoyama27/)
+* [解析よもやま話 【第27回：材料の破断と要素サイズ】](https://support.sw.siemens.com/knowledge-base/KB000227569_JA)
 * [CAE エンジニアですが AI コンテストに参加してみました](https://blog.altairjp.co.jp/ai-contest-fukuoka/)
 * [CAE歴20年の私が作った初心者向け衝突解析マニュアル](https://blog.altairjp.co.jp/crash-analysis-manual/)
 * [Altair Monarch に助けられた話](https://blog.altairjp.co.jp/altair-monarch-radioss/)
@@ -618,8 +618,8 @@
 * [ランダム応答解析で、累積RMS を出力する方法](https://support.sw.siemens.com/knowledge-base/KB000192791_JA)
 * [強制速度 (/IMPVEL) を、センサー (/SENSOR) を使って、目標荷重で止める方法](https://support.sw.siemens.com/knowledge-base/KB000193505_JA)
 * [強制速度 (/IMPVEL) をセンサー (/SENSOR) で解除する方法](https://support.sw.siemens.com/knowledge-base/KB000193504_JA)
-* [簡単なボルトプリテンション](https://community.altair.com/discussion/3328/%E7%B0%A1%E5%8D%98%E3%81%AA%E3%83%9C%E3%83%AB%E3%83%88%E3%83%97%E3%83%AA%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3)
-  * https://support.sw.siemens.com/knowledge-base/AL3328
+* [簡単なボルトプリテンション](https://support.sw.siemens.com/knowledge-base/AL3328)
+  * https://community.altair.com/discussion/3328/
 * [線形解析には接触カード CONTACT を使わない方が良い理由](https://support.sw.siemens.com/knowledge-base/KB000192318_JA)
 * [自作ユニットセルの要件 for 2026](https://support.sw.siemens.com/knowledge-base/KB000191841_JA)
 * [陽解法で、エッジ対エッジ接触を行う方法](https://support.sw.siemens.com/knowledge-base/KB000193355_JA)
