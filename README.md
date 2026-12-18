@@ -14,11 +14,16 @@
   * https://community.altair.com/discussion/37978/
 * [重複しているシェル要素を両方とも選択、表示する方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL38402)
   * https://community.altair.com/discussion/38402/)
-* [ブロック線図で、入出力の関係を確認する方法](https://community.altair.com/discussion/37335/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E7%B7%9A%E5%9B%B3%E3%81%A7-%E5%85%A5%E5%87%BA%E5%8A%9B%E3%81%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [シェルの要素座標系、材料座標系の表示、変更方法](https://community.altair.com/discussion/38269/%E3%82%B7%E3%82%A7%E3%83%AB%E3%81%AE%E8%A6%81%E7%B4%A0%E5%BA%A7%E6%A8%99%E7%B3%BB-%E6%9D%90%E6%96%99%E5%BA%A7%E6%A8%99%E7%B3%BB%E3%81%AE%E8%A1%A8%E7%A4%BA-%E5%A4%89%E6%9B%B4%E6%96%B9%E6%B3%95)
-* [ローターダイナミクスの例題 OS-T: 1372 を動画で説明します。](https://community.altair.com/discussion/37562/%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%82%AF%E3%82%B9%E3%81%AE%E4%BE%8B%E9%A1%8C-os-t-1372-%E3%82%92%E5%8B%95%E7%94%BB%E3%81%A7%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99)
-* [フラッタ解析結果のプロットを作成する方法](https://community.altair.com/discussion/37457/%E3%83%95%E3%83%A9%E3%83%83%E3%82%BF%E8%A7%A3%E6%9E%90%E7%B5%90%E6%9E%9C%E3%81%AE%E3%83%97%E3%83%AD%E3%83%83%E3%83%88%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
-* [新しいHyperMeshの手触りの良さを説明します](https://community.altair.com/discussion/40338/%E6%96%B0%E3%81%97%E3%81%84hypermesh%E3%81%AE%E6%89%8B%E8%A7%A6%E3%82%8A%E3%81%AE%E8%89%AF%E3%81%95%E3%82%92%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99)
+* [ブロック線図で、入出力の関係を確認する方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL37335)
+  * https://community.altair.com/discussion/37335/
+* [シェルの要素座標系、材料座標系の表示、変更方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL38269)
+  * https://community.altair.com/discussion/38269/
+* [ローターダイナミクスの例題 OS-T: 1372 を動画で説明します。](https://support.sw.siemens.com/ja-JP/knowledge-base/AL37562)
+  * https://community.altair.com/discussion/37562/
+* [フラッタ解析結果のプロットを作成する方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL37457)
+  * https://community.altair.com/discussion/37457/
+* [新しいHyperMeshの手触りの良さを説明します](https://support.sw.siemens.com/ja-JP/knowledge-base/AL40338)
+  * https://community.altair.com/discussion/40338/
 * [ドメインによる、なめらかに要素が伸縮するモーフィング](https://community.altair.com/discussion/38641/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B-%E3%81%AA%E3%82%81%E3%82%89%E3%81%8B%E3%81%AB%E8%A6%81%E7%B4%A0%E3%81%8C%E4%BC%B8%E7%B8%AE%E3%81%99%E3%82%8B%E3%83%A2%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E3%82%B0)
 * [ジオメトリフィッティングによる万能なモーフィング方法](https://community.altair.com/discussion/39090/%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%83%95%E3%82%A3%E3%83%83%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%87%E8%83%BD%E3%81%AA%E3%83%A2%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95)
 * [FEM にもジオメトリにもなる FE ジオメトリの操作デモ in 2023.1](https://community.altair.com/discussion/37949/fem-%E3%81%AB%E3%82%82%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%81%AB%E3%82%82%E3%81%AA%E3%82%8B-fe-%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%81%AE%E6%93%8D%E4%BD%9C%E3%83%87%E3%83%A2-in-2023-1)
