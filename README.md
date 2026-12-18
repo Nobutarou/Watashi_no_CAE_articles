@@ -24,12 +24,18 @@
   * https://community.altair.com/discussion/37457/
 * [新しいHyperMeshの手触りの良さを説明します](https://support.sw.siemens.com/ja-JP/knowledge-base/AL40338)
   * https://community.altair.com/discussion/40338/
-* [ドメインによる、なめらかに要素が伸縮するモーフィング](https://community.altair.com/discussion/38641/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B-%E3%81%AA%E3%82%81%E3%82%89%E3%81%8B%E3%81%AB%E8%A6%81%E7%B4%A0%E3%81%8C%E4%BC%B8%E7%B8%AE%E3%81%99%E3%82%8B%E3%83%A2%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E3%82%B0)
-* [ジオメトリフィッティングによる万能なモーフィング方法](https://community.altair.com/discussion/39090/%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%83%95%E3%82%A3%E3%83%83%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%87%E8%83%BD%E3%81%AA%E3%83%A2%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95)
-* [FEM にもジオメトリにもなる FE ジオメトリの操作デモ in 2023.1](https://community.altair.com/discussion/37949/fem-%E3%81%AB%E3%82%82%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%81%AB%E3%82%82%E3%81%AA%E3%82%8B-fe-%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%81%AE%E6%93%8D%E4%BD%9C%E3%83%87%E3%83%A2-in-2023-1)
-* [Midmesh で中立面の位置に最初からシェルメッシュを貼ることができます](https://community.altair.com/discussion/37898/midmesh-%E3%81%A7%E4%B8%AD%E7%AB%8B%E9%9D%A2%E3%81%AE%E4%BD%8D%E7%BD%AE%E3%81%AB%E6%9C%80%E5%88%9D%E3%81%8B%E3%82%89%E3%82%B7%E3%82%A7%E3%83%AB%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5%E3%82%92%E8%B2%BC%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99)
-* [結果ファイルから数字を直接取ってくるのは Result Query 機能が便利です。](https://community.altair.com/discussion/39391/%E7%B5%90%E6%9E%9C%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E6%95%B0%E5%AD%97%E3%82%92%E7%9B%B4%E6%8E%A5%E5%8F%96%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%AE%E3%81%AF-result-query-%E6%A9%9F%E8%83%BD%E3%81%8C%E4%BE%BF%E5%88%A9%E3%81%A7%E3%81%99)
-* [ソリッド CAD、ソリッド要素に、ぴったり同じ形になるビーム要素を作る方法](https://community.altair.com/discussion/38768/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89-cad-%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E8%A6%81%E7%B4%A0%E3%81%AB-%E3%81%B4%E3%81%A3%E3%81%9F%E3%82%8A%E5%90%8C%E3%81%98%E5%BD%A2%E3%81%AB%E3%81%AA%E3%82%8B%E3%83%93%E3%83%BC%E3%83%A0%E8%A6%81%E7%B4%A0%E3%82%92%E4%BD%9C%E3%82%8B%E6%96%B9%E6%B3%95)
+* [ドメインによる、なめらかに要素が伸縮するモーフィング](https://support.sw.siemens.com/ja-JP/knowledge-base/AL38641)
+  * https://community.altair.com/discussion/38641/
+* [ジオメトリフィッティングによる万能なモーフィング方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL39090)
+  * https://community.altair.com/discussion/39090/
+* [FEM にもジオメトリにもなる FE ジオメトリの操作デモ in 2023.1](https://support.sw.siemens.com/ja-JP/knowledge-base/AL37949)
+  * https://community.altair.com/discussion/37949/
+* [Midmesh で中立面の位置に最初からシェルメッシュを貼ることができます](https://support.sw.siemens.com/ja-JP/knowledge-base/AL37898)
+  * https://community.altair.com/discussion/37898/
+* [結果ファイルから数字を直接取ってくるのは Result Query 機能が便利です。](https://support.sw.siemens.com/ja-JP/knowledge-base/AL39391)
+  * https://community.altair.com/discussion/39391/
+* [ソリッド CAD、ソリッド要素に、ぴったり同じ形になるビーム要素を作る方法](https://support.sw.siemens.com/ja-JP/knowledge-base/AL38768)
+  * https://community.altair.com/discussion/38768/
 * [HyperMesh ならシェル要素面にフィットするビーム要素を簡単に作成できます](https://community.altair.com/discussion/38748/hypermesh-%E3%81%AA%E3%82%89%E3%82%B7%E3%82%A7%E3%83%AB%E8%A6%81%E7%B4%A0%E9%9D%A2%E3%81%AB%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E3%83%93%E3%83%BC%E3%83%A0%E8%A6%81%E7%B4%A0%E3%82%92%E7%B0%A1%E5%8D%98%E3%81%AB%E4%BD%9C%E6%88%90%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99)
 * [ビーム要素の仮想形状のソリッドジオメトリを作成する方法](https://community.altair.com/discussion/38471/%E3%83%93%E3%83%BC%E3%83%A0%E8%A6%81%E7%B4%A0%E3%81%AE%E4%BB%AE%E6%83%B3%E5%BD%A2%E7%8A%B6%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%88%E3%83%AA%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 * [HyperMesh なら FiberSim の積層情報から積層シェルモデルを一発で作り上げることができます](https://community.altair.com/discussion/40211/hypermesh-%E3%81%AA%E3%82%89-fibersim-%E3%81%AE%E7%A9%8D%E5%B1%A4%E6%83%85%E5%A0%B1%E3%81%8B%E3%82%89%E7%A9%8D%E5%B1%A4%E3%82%B7%E3%82%A7%E3%83%AB%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E4%B8%80%E7%99%BA%E3%81%A7%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99)
